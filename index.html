@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chirag Salvi | Martial Arts Coach &amp; Self-Defense Educator</title>
+<meta name="description" content="Build confidence. Master control. Stay prepared. Chirag Salvi – Martial Arts Coach and Self-Defense Educator, Founder of Battle Fit Academy, Mumbai.">
+<link rel="icon" href="chirag.jpg">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0c;--bg2:#121214;--card:#17171a;--line:rgba(255,255,255,.1);--red:#e11d2e;--red2:#ff3b4a;--txt:#d9d9de;--mut:#8f8f99}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',sans-serif;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.cond{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;color:#fff}
+a{color:inherit;text-decoration:none}ul{list-style:none}img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.4rem}
+.red{color:var(--red)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--red);z-index:200}
+[data-r]{opacity:0;transform:translateY(32px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0s)}
+[data-r].in{opacity:1;transform:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:100;background:rgba(11,11,12,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:1rem}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo i{color:var(--red);font-size:1.5rem;transform:skewX(-12deg)}
+.logo b{display:block;font-family:'Barlow Condensed';font-style:italic;font-weight:800;font-size:1.55rem;letter-spacing:1px;color:#fff;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-size:.5rem;letter-spacing:1px;color:var(--mut);text-transform:uppercase}
+.links{display:flex;gap:1.6rem}
+.links a{font-size:.82rem;font-weight:500;color:#e6e6ea;position:relative;padding:.3rem 0}
+.links a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:var(--red);transition:.3s}
+.links a:hover::after,.links a.act::after{right:0}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.8rem 1.3rem;border-radius:4px;font-family:'Inter';font-weight:700;font-size:.78rem;letter-spacing:.8px;text-transform:uppercase;border:1px solid var(--red);cursor:pointer;transition:.25s;color:#fff}
+.btn-r{background:var(--red)}.btn-r:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 10px 26px rgba(225,29,46,.45)}
+.btn-o{background:transparent;border-color:rgba(255,255,255,.7)}.btn-o:hover{background:#fff;color:#000}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.4rem}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:4rem 0 0;background:radial-gradient(900px 500px at 78% 40%,rgba(225,29,46,.22),transparent 60%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:1rem;align-items:end;min-height:520px}
+.eyebrow{display:flex;align-items:center;gap:.8rem;font-size:.72rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:#fff;margin-bottom:1.3rem}
+.eyebrow::after{content:"";width:60px;height:2px;background:var(--red)}
+.hero h1{font-style:italic;font-weight:800;font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:.98;letter-spacing:.5px}
+.hero h2.name{font-style:italic;font-weight:800;font-size:clamp(2.2rem,4.6vw,3.6rem);color:var(--red);margin:.8rem 0 .5rem;line-height:1}
+.hero .sub{font-size:1.05rem;color:#fff;font-weight:500}
+.hero .meta{margin:.7rem 0 1.6rem;color:var(--txt);font-size:.9rem}
+.typed{margin-bottom:1.4rem;color:var(--mut);font-size:.95rem}.typed b{color:#fff}
+.caret{display:inline-block;width:2px;height:1em;background:var(--red);margin-left:3px;vertical-align:-2px;animation:bk 1s steps(2) infinite}
+@keyframes bk{50%{opacity:0}}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;padding-bottom:3rem}
+.hero-img{position:relative;align-self:end;justify-self:center;width:100%;max-width:470px}
+.hero-img::before{content:"";position:absolute;left:8%;right:8%;bottom:0;height:80%;border:2px solid var(--red);border-bottom:0;transform:skewX(-6deg);opacity:.7}
+.hero-img .ph{position:relative;aspect-ratio:1/1.08;overflow:hidden;border-radius:6px 6px 0 0;background:#1a1a1d;box-shadow:0 -10px 60px rgba(225,29,46,.3)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 18%;filter:contrast(1.05) saturate(.95)}
+.hero-img .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(11,11,12,.85),transparent 40%),linear-gradient(90deg,rgba(11,11,12,.55),transparent 35%)}
+.hero-img .tag{position:absolute;left:14px;bottom:14px;z-index:3;font-family:'Barlow Condensed';font-weight:800;font-style:italic;font-size:1.3rem;color:#fff;text-transform:uppercase;letter-spacing:1px}
+.hero-img .tag small{display:block;font-family:'Inter';font-style:normal;font-weight:500;font-size:.7rem;color:var(--red2);letter-spacing:1.5px}
+
+/* stats */
+.stats{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.st{text-align:center;padding:1.5rem 1rem;border-right:1px solid var(--line)}
+.st:last-child{border:0}
+.st i{color:var(--red);font-size:1.5rem;margin-bottom:.3rem}
+.st b{display:block;font-family:'Barlow Condensed';font-size:2.4rem;font-weight:800;color:var(--red);line-height:1}
+.st small{color:#fff;font-size:.8rem;font-weight:500}
+
+/* sections */
+section.s{padding:3.4rem 0}
+.sh{display:flex;align-items:center;gap:1.2rem;margin-bottom:1.6rem}
+.sh h2{font-size:1.9rem;font-weight:800;white-space:nowrap}
+.sh::after{content:"";height:2px;width:70px;background:var(--red);flex:0 0 auto}
+.sh p{margin-left:auto;font-size:.78rem;color:var(--mut);text-align:right}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:2.2rem;align-items:center}
+.about .pic{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;background:#1a1a1d}
+.about .pic::before{content:"";position:absolute;left:-8px;top:-8px;width:60%;height:60%;border-left:5px solid var(--red);border-top:5px solid var(--red);z-index:3}
+.about .pic img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+.about h3{font-size:1.4rem;margin-bottom:.8rem;text-transform:none;font-family:'Inter';font-weight:700}
+.about p{margin-bottom:.9rem;font-size:.95rem}
+.ab-li{display:flex;gap:.9rem;align-items:center;margin-top:.8rem}
+.ab-li i{width:40px;height:40px;display:grid;place-items:center;color:var(--red);font-size:1.3rem}
+.ab-li b{display:block;color:#fff;font-size:.9rem}.ab-li small{color:var(--mut)}
+
+/* cards */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.tile{position:relative;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:.35s}
+.tile:hover{transform:translateY(-8px);border-color:var(--red);box-shadow:0 18px 40px rgba(225,29,46,.25)}
+.tile .im{aspect-ratio:4/3;overflow:hidden;position:relative;background:linear-gradient(135deg,#222,#3a1015)}
+.tile .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s;filter:grayscale(.25) contrast(1.05)}
+.tile:hover .im img{transform:scale(1.1)}
+.tile .im::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,23,26,.95),transparent 55%)}
+.tile .ic{position:absolute;left:12px;bottom:-16px;z-index:3;width:36px;height:36px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-size:.9rem;box-shadow:0 6px 16px rgba(225,29,46,.5)}
+.tile .bd{padding:1.5rem 1rem 1.1rem}
+.tile h3{font-size:1.05rem;font-family:'Inter';font-weight:700;text-transform:none;margin-bottom:.2rem}
+.tile p{font-size:.8rem;color:var(--mut);line-height:1.45}
+.disc .im{aspect-ratio:16/10}
+.disc .nm{position:absolute;left:0;bottom:10px;z-index:3;background:var(--red);padding:.15rem .8rem .15rem .7rem;font-family:'Barlow Condensed';font-weight:800;font-style:italic;font-size:1.05rem;color:#fff;text-transform:uppercase;transform:skewX(-10deg)}
+.disc .bd{padding:.8rem 1rem}
+
+/* achievements */
+.ach{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:1rem;overflow:hidden;background:linear-gradient(100deg,var(--bg2) 55%,#2a0a0e);border:1px solid var(--line);border-radius:6px;padding:1.8rem}
+.ach::after{content:"";position:absolute;right:-60px;top:0;bottom:0;width:240px;background:var(--red);transform:skewX(-24deg);opacity:.85}
+.tlv{position:relative;z-index:2;padding-left:2rem}
+.tlv::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--red)}
+.tlv li{position:relative;display:flex;gap:1rem;align-items:center;margin-bottom:1.1rem}
+.tlv li::before{content:"";position:absolute;left:-2rem;top:50%;transform:translateY(-50%);width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+.tlv li>i{font-size:1.5rem;color:var(--red);width:34px;text-align:center}
+.tlv b{display:block;color:#fff;font-size:.95rem}.tlv small{color:var(--mut);font-size:.78rem}
+.ach .pt{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:center}
+.ach .pt img{max-height:300px;width:auto;object-fit:cover;object-position:center top;filter:grayscale(1) contrast(1.1);border-radius:6px;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent);mask-image:linear-gradient(180deg,#000 60%,transparent)}
+
+/* collabs */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chips div{flex:1 1 130px;text-align:center;padding:.7rem .8rem;border:1px solid var(--line);background:var(--card);border-radius:4px;transition:.3s}
+.chips div:hover{border-color:var(--red);transform:translateY(-4px);background:#1d0c0f}
+.chips b{display:block;color:#fff;font-size:.82rem}.chips small{color:var(--mut);font-size:.7rem}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+.gal div{aspect-ratio:4/3;border-radius:4px;overflow:hidden;position:relative;background:linear-gradient(135deg,#222,#3a1015);border:1px solid var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.gal div:hover img{transform:scale(1.12)}
+.gal div::after{content:"\f002";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;inset:0;display:grid;place-items:center;font-size:1.6rem;color:#fff;background:rgba(225,29,46,.55);opacity:0;transition:.3s}
+.gal div:hover::after{opacity:1}
+
+/* cta */
+.cta-sec{background:linear-gradient(100deg,#1c070b,var(--bg2) 55%);border-top:1px solid var(--line);padding:3rem 0}
+.cta-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center}
+.cta-l{display:flex;gap:1.4rem;align-items:center}
+.cta-l .av{flex:0 0 150px;height:190px;border-radius:6px;overflow:hidden;border-bottom:4px solid var(--red);background:#1a1a1d}
+.cta-l .av img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.cta-l h2{font-style:italic;font-size:2rem;font-weight:800;line-height:1.02;margin-bottom:.6rem}
+.cta-l p{font-size:.88rem;margin-bottom:1rem}
+.form{border:1px solid var(--red);border-radius:6px;padding:1.4rem;background:rgba(0,0,0,.35)}
+.form h3{font-size:1.25rem;margin-bottom:1rem}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.form input,.form select,.form textarea{width:100%;background:#0e0e10;border:1px solid var(--line);color:#fff;padding:.7rem .8rem;border-radius:3px;font:inherit;font-size:.82rem;transition:.25s}
+.form input:focus,.form select:focus,.form textarea:focus{outline:0;border-color:var(--red);box-shadow:0 0 0 3px rgba(225,29,46,.2)}
+.form textarea{grid-column:1/-1;min-height:70px;resize:vertical}
+.form .full{grid-column:1/-1}
+.form .btn{margin-top:.8rem;justify-content:center}
+
+footer{background:#070708;border-top:1px solid var(--line);padding:1.1rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between}
+footer ul{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;font-size:.78rem}
+footer li{display:flex;gap:.5rem;align-items:center}footer li i{color:var(--red)}
+footer a:hover{color:#fff}
+.soc{display:flex;gap:.4rem}.soc a{width:32px;height:32px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:.8rem;transition:.25s}.soc a:hover{background:var(--red);border-color:var(--red);color:#fff}
+.copy{width:100%;text-align:center;font-size:.72rem;color:var(--mut);padding-top:.7rem;border-top:1px solid var(--line)}
+
+#wa{position:fixed;right:16px;bottom:76px;z-index:90;width:46px;height:46px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:1.4rem;box-shadow:0 8px 22px rgba(37,211,102,.4)}
+#up{position:fixed;right:16px;bottom:20px;z-index:90;width:46px;height:46px;border-radius:50%;border:0;background:var(--red);color:#fff;opacity:0;pointer-events:none;transition:.3s;transform:translateY(14px);cursor:pointer}
+#up.show{opacity:1;pointer-events:auto;transform:none}
+
+@media(max-width:991px){
+  .links{position:absolute;top:70px;left:0;right:0;background:#0b0b0c;flex-direction:column;gap:0;padding:.6rem 1.4rem 1rem;border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}.links a{padding:.8rem 0;border-bottom:1px solid var(--line)}
+  .burger{display:block}.nav .btn{display:none}
+  .hero .wrap{grid-template-columns:1fr;min-height:0}
+  .hero-img{max-width:380px;order:-1;margin-top:-.5rem}
+  .cta{padding-bottom:1.6rem}
+  .stats .wrap{grid-template-columns:1fr 1fr}.st:nth-child(2){border-right:0}.st:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .about,.cta-g{grid-template-columns:1fr}
+  .grid4,.gal{grid-template-columns:1fr 1fr}
+  .ach{grid-template-columns:1fr}.ach .pt{display:none}.ach::after{opacity:.4}
+  .sh p{display:none}
+}
+@media(max-width:575px){
+  .cta-l{flex-direction:column;align-items:flex-start}.cta-l .av{width:100%;flex-basis:auto;height:220px}
+  .fg{grid-template-columns:1fr}
+  .tile .bd{padding:1.4rem .8rem .8rem}
+  .sh h2{white-space:normal;font-size:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}[data-r]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo"><i class="fa-solid fa-shield-halved"></i><span><b>Chirag Salvi</b><small>Martial Arts Coach &amp; Self-Defense Educator</small></span></a>
+    <nav class="links" id="links">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#achievements">Achievements</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-r">Book a Workshop <i class="fa-solid fa-arrow-right"></i></a>
+    <button class="burger" id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" data-r>Martial Arts &nbsp;|&nbsp; Self-Defense &nbsp;|&nbsp; Fitness</div>
+      <h1 data-r style="--d:.1s">Build Confidence.<br>Master Control.<br>Stay Prepared.</h1>
+      <h2 class="name" data-r style="--d:.2s">Chirag Salvi</h2>
+      <div class="sub" data-r style="--d:.25s">Professional Martial Arts Coach &amp; Self-Defense Educator</div>
+      <div class="meta" data-r style="--d:.3s">12+ Years Experience &nbsp;|&nbsp; 600+ Workshops &nbsp;|&nbsp; 1,000+ People Empowered</div>
+      <div class="typed" data-r style="--d:.35s">Specialist in <b id="typed"></b><span class="caret"></span></div>
+      <div class="cta" data-r style="--d:.4s">
+        <a href="#contact" class="btn btn-r"><i class="fa-regular fa-calendar-check"></i> Book a Workshop <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#expertise" class="btn btn-o">Explore Expertise</a>
+      </div>
+    </div>
+    <div class="hero-img" data-r="z" style="--d:.2s">
+      <div class="ph">
+        <img src="chirag.jpg" alt="Chirag Salvi" onerror="this.style.visibility='hidden'">
+        <div class="tag">Chirag Salvi<small>Founder, Battle Fit Academy</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats"><div class="wrap">
+  <div class="st"><i class="fa-solid fa-trophy"></i><b><span data-c="12">0</span>+</b><small>Years of Experience</small></div>
+  <div class="st"><i class="fa-solid fa-people-group"></i><b><span data-c="600">0</span>+</b><small>Self-Defense Workshops</small></div>
+  <div class="st"><i class="fa-solid fa-users"></i><b><span data-c="1000" data-k="1">0</span>+</b><small>People Empowered</small></div>
+  <div class="st"><i class="fa-solid fa-bullseye"></i><b><span data-c="300">0</span>+</b><small>Combat Athletes Mentored</small></div>
+</div></div>
+
+<!-- ABOUT -->
+<section class="s" id="about">
+  <div class="wrap about">
+    <div class="pic" data-r="l"><img src="https://www.battlefitacademy.com/Academy%20About%20us.webp" alt="Battle Fit Academy" onerror="this.onerror=null;this.src='chirag.jpg'"></div>
+    <div data-r style="--d:.1s">
+      <div class="sh" style="margin-bottom:1rem"><h2>About <span class="red">Chirag Salvi</span></h2></div>
+      <h3>More Than Martial Arts. Building Confidence for Life.</h3>
+      <p>A professional martial arts coach and self-defense educator with over 12 years of experience, Chirag Salvi is the Founder of Battle Fit &amp; Battle Fit Academy.</p>
+      <p>He conducts practical, real-world training programs for corporates, educational institutions and NGOs, focused on self-defense, awareness, fitness and overall personal safety. His approach blends Judo, Krav Maga, Kickboxing, Kalaripayattu and Functional Fitness, focusing on awareness, adaptability and control.</p>
+      <div class="ab-li"><i class="fa-solid fa-graduation-cap"></i><div><b>M.P.Ed – Master of Physical Education</b><small>Singhania University | 2022 – 2025</small></div></div>
+      <div class="ab-li"><i class="fa-solid fa-location-dot"></i><div><b>Founder – Battle Fit &amp; Battle Fit Academy</b><small>Martial Arts | Self-Defense | Fitness &middot; Mumbai</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section class="s" id="expertise" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sh" data-r><h2>Areas of <span class="red">Expertise</span></h2><p>Tailored training programs for individuals, organisations and institutions.</p></div>
+    <div class="grid4">
+      <div class="tile" data-r><div class="im"><img src="https://images.pexels.com/photos/3629181/pexels-photo-3629181.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="ic"><i class="fa-solid fa-briefcase"></i></span></div><div class="bd"><h3>Corporate Self-Defense</h3><p>Workplace safety and practical self-defense workshops.</p></div></div>
+      <div class="tile" data-r style="--d:.08s"><div class="im"><img src="https://images.pexels.com/photos/7045483/pexels-photo-7045483.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="ic"><i class="fa-solid fa-shield-halved"></i></span></div><div class="bd"><h3>Women's Safety</h3><p>Awareness, confidence and personal safety training.</p></div></div>
+      <div class="tile" data-r style="--d:.16s"><div class="im"><img src="https://www.battlefitacademy.com/service1.webp" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="ic"><i class="fa-solid fa-dumbbell"></i></span></div><div class="bd"><h3>Functional Fitness</h3><p>Strength, conditioning and movement development.</p></div></div>
+      <div class="tile" data-r style="--d:.24s"><div class="im"><img src="https://images.pexels.com/photos/6253336/pexels-photo-6253336.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="ic"><i class="fa-solid fa-hand-fist"></i></span></div><div class="bd"><h3>Combat Sports Mentorship</h3><p>Technical development and athlete mentorship.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DISCIPLINES -->
+<section class="s" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sh" data-r><h2>Martial Arts <span class="red">Disciplines</span></h2><p>A well-rounded training approach across multiple combat systems.</p></div>
+    <div class="grid4">
+      <div class="tile disc" data-r><div class="im"><img src="https://images.pexels.com/photos/8038494/pexels-photo-8038494.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="nm">Judo</span></div><div class="bd"><p>Ni-Dan (Grade 2 Black Belt, 2019)</p></div></div>
+      <div class="tile disc" data-r style="--d:.08s"><div class="im"><img src="https://images.pexels.com/photos/7045572/pexels-photo-7045572.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="nm">Krav Maga</span></div><div class="bd"><p>1st Degree Black Belt – Kapap</p></div></div>
+      <div class="tile disc" data-r style="--d:.16s"><div class="im"><img src="https://images.pexels.com/photos/3340319/pexels-photo-3340319.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="nm">Kickboxing</span></div><div class="bd"><p>Grade 1 Black Belt</p></div></div>
+      <div class="tile disc" data-r style="--d:.24s"><div class="im"><img src="https://images.pexels.com/photos/7990628/pexels-photo-7990628.jpeg?auto=compress&cs=tinysrgb&w=700" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><span class="nm">Kalaripayattu</span></div><div class="bd"><p>Level 2 Certification</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="s" id="achievements" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sh" data-r><h2>Key <span class="red">Achievements</span></h2></div>
+    <div class="ach" data-r>
+      <ul class="tlv">
+        <li><i class="fa-solid fa-clapperboard"></i><div><b>Trained Diljit Dosanjh for the film "Arjun Patiala"</b><small>Martial arts and action training for the movie</small></div></li>
+        <li><i class="fa-solid fa-trophy"></i><div><b>Technical Committee Chairman – K-1 India Federation</b><small>2022 – 2024</small></div></li>
+        <li><i class="fa-solid fa-people-line"></i><div><b>Head of Grappling Department – Combat Fit Pro Course</b><small>2023 – 2026</small></div></li>
+        <li><i class="fa-solid fa-bullseye"></i><div><b>Mentored 300+ Combat Athletes &amp; conducted 600+ workshops</b><small>Across India</small></div></li>
+      </ul>
+      <div class="pt"><img src="chirag.jpg" alt="Chirag Salvi" onerror="this.style.visibility='hidden'"></div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLABS -->
+<section class="s" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sh" data-r><h2>Corporate &amp; Institutional <span class="red">Collaborations</span></h2><p>Trusted by leading organisations for training and safety programs.</p></div>
+    <div class="chips" data-r>
+      <div><b>Reliance</b><small>Industries Limited</small></div><div><b>Mahetik</b><small>Entertainment</small></div><div><b>Greeksoft</b><small>Technology</small></div><div><b>J D Barda</b><small>School</small></div><div><b>Sydenham</b><small>College</small></div><div><b>Elphinstone</b><small>College</small></div><div><b>Lala</b><small>College</small></div>
+      <div><b>Stairs</b><small>Foundation</small></div><div><b>Salaam Baalak</b><small>Trust</small></div><div><b>Lions</b><small>Clubs</small></div><div><b>Brihanmumbai</b><small>Municipal Corporation</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="s" id="gallery" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sh" data-r><h2>Training <span class="red">Gallery</span></h2><p>Glimpses from workshops, training sessions and events.</p></div>
+    <div class="gal">
+      <div data-r><img src="https://www.battlefitacademy.com/index.webp" alt="Battle Fit training" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+      <div data-r style="--d:.08s"><img src="https://www.battlefitacademy.com/service2.webp" alt="Battle Fit session" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+      <div data-r style="--d:.16s"><img src="https://www.battlefitacademy.com/Why%20chose%20Battle%20fit%20Academy%20.webp" alt="Why Battle Fit Academy" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+      <div data-r style="--d:.24s"><img src="https://www.battlefitacademy.com/service1.webp" alt="Battle Fit results" loading="lazy" onerror="this.style.visibility='hidden'"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA + FORM -->
+<section class="cta-sec" id="contact">
+  <div class="wrap cta-g">
+    <div class="cta-l" data-r="l">
+      <div class="av"><img src="chirag.jpg" alt="Chirag Salvi" onerror="this.style.visibility='hidden'"></div>
+      <div>
+        <h2>Confidence<br>Starts With<br><span class="red">Preparation.</span></h2>
+        <p>Bring practical self-defense and awareness training to your organisation, institution or community.</p>
+        <a href="https://wa.me/919820842939" target="_blank" rel="noopener" class="btn btn-r"><i class="fa-brands fa-whatsapp"></i> Book a Workshop</a>
+      </div>
+    </div>
+    <form class="form" id="enq" data-r style="--d:.1s">
+      <h3>Workshop <span class="red">Enquiry</span></h3>
+      <div class="fg">
+        <input name="name" placeholder="Full Name *" required>
+        <input name="org" placeholder="Organisation / Company *" required>
+        <input name="email" type="email" placeholder="Email Address *" required>
+        <input name="phone" type="tel" placeholder="Phone Number *" required>
+        <select name="int" class="full" required>
+          <option value="">Interested In *</option>
+          <option>Corporate Self-Defense</option><option>Women's Safety Workshop</option><option>Functional Fitness</option><option>Combat Sports Mentorship</option><option>Other</option>
+        </select>
+        <textarea name="msg" placeholder="Message"></textarea>
+      </div>
+      <button class="btn btn-r" type="submit" style="width:100%">Submit Enquiry <i class="fa-solid fa-arrow-right"></i></button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="logo"><i class="fa-solid fa-shield-halved"></i><span><b>Chirag Salvi</b><small>Martial Arts Coach &amp; Self-Defense Educator</small></span></a>
+    <ul>
+      <li><i class="fa-solid fa-phone"></i><a href="tel:+919820842939">+91 98208 42939</a></li>
+      <li><i class="fa-regular fa-envelope"></i><a href="mailto:teambattlefit@gmail.com">teambattlefit@gmail.com</a></li>
+      <li><i class="fa-solid fa-location-dot"></i>Mumbai, Maharashtra</li>
+      <li><i class="fa-solid fa-globe"></i><a href="https://www.battlefitacademy.com/" target="_blank" rel="noopener">battlefitacademy.com</a></li>
+    </ul>
+    <div class="soc">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/reel/DUnRzxejNGK/?igsh=MTdtaG52c29nbXdhNA==" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://youtube.com/@battle_fit?si=5Dxr4erJYiRjOI0" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <div class="copy">&copy; <span id="yr"></span> Chirag Salvi. All rights reserved.</div>
+  </div>
+</footer>
+
+<a id="wa" href="https://wa.me/919820842939" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button id="up" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  $('#yr').textContent=new Date().getFullYear();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+  $$('[data-r]').forEach(function(el){io.observe(el)});
+  function count(el){var end=+el.dataset.c,k=el.dataset.k,t0=performance.now();
+    (function s(t){var p=Math.min((t-t0)/1800,1),v=Math.floor(end*(1-Math.pow(1-p,3)));el.textContent=k?v.toLocaleString('en-IN'):v;if(p<1)requestAnimationFrame(s)})(t0)}
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);cio.unobserve(e.target)}})},{threshold:.5});
+  $$('[data-c]').forEach(function(el){cio.observe(el)});
+  var w=['Judo','Krav Maga','Kickboxing','Kalaripayattu','Functional Fitness'],wi=0,ci=0,d=false,t=$('#typed');
+  (function ty(){var x=w[wi];t.textContent=x.substring(0,ci);
+    if(!d&&ci<x.length){ci++;setTimeout(ty,90)}else if(!d){d=true;setTimeout(ty,1300)}
+    else if(ci>0){ci--;setTimeout(ty,45)}else{d=false;wi=(wi+1)%w.length;setTimeout(ty,250)}})();
+  var bar=$('#bar'),up=$('#up');
+  addEventListener('scroll',function(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(y/h*100)+'%';up.classList.toggle('show',y>600)},{passive:true});
+  up.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+  $('#burger').onclick=function(){$('#links').classList.toggle('open')};
+  var ls=$$('.links a');
+  ls.forEach(function(a){a.addEventListener('click',function(){$('#links').classList.remove('open')})});
+  var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ls.forEach(function(a){a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+  ls.forEach(function(a){var s=$(a.getAttribute('href'));if(s)spy.observe(s)});
+  // enquiry -> opens WhatsApp with the filled details
+  $('#enq').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target;
+    var m='Workshop Enquiry%0AName: '+encodeURIComponent(f.name.value)+'%0AOrganisation: '+encodeURIComponent(f.org.value)+'%0AEmail: '+encodeURIComponent(f.email.value)+'%0APhone: '+encodeURIComponent(f.phone.value)+'%0AInterested in: '+encodeURIComponent(f.int.value)+'%0AMessage: '+encodeURIComponent(f.msg.value);
+    window.open('https://wa.me/919820842939?text='+m,'_blank');f.reset();
+  });
+})();
+</script>
+</body>
+</html>
